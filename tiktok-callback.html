@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TikTok login – Pasta Market Autopost</title><link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html">Pasta Market Autopost</a><nav><a href="index.html">Home</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav></header>
+<main>
+<h1>TikTok login</h1>
+<div id="ok" hidden><p>Login approved. Copy this code and paste it where the Autopost tool asks for it:</p><div class="code" id="code"></div><button onclick="navigator.clipboard.writeText(document.getElementById(&#39;code&#39;).textContent);this.textContent=&#39;Copied&#39;">Copy code</button><p class="muted">The code is valid for a short time only. This page sends nothing anywhere.</p></div>
+<div id="err" hidden><p>Login was not completed.</p><div class="code" id="msg"></div></div>
+<div id="none"><p>This page receives the TikTok login result for Pasta Market Autopost.</p></div>
+<script>
+const p=new URLSearchParams(location.search);
+if(p.get("code")){document.getElementById("none").hidden=true;document.getElementById("ok").hidden=false;document.getElementById("code").textContent=p.get("code");}
+else if(p.get("error")){document.getElementById("none").hidden=true;document.getElementById("err").hidden=false;document.getElementById("msg").textContent=p.get("error")+": "+(p.get("error_description")||"");}
+</script>
+</main>
+<footer>© 2026 Pasta Market · La Rambla, Barcelona</footer>
+</body></html>
